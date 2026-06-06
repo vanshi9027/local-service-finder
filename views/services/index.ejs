@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>ServiceHub</title>
+</head>
+
+<body>
+
+    <h1>All Services</h1>
+
+    <% for(let service of allservice){ %>
+
+        <div>
+            <img src="<%= service.image %>" width="500">
+            <h2>
+                <a href="/service/<%= service._id %>">
+                    <%= service.title %>
+                </a>
+            </h2>
+
+
+
+            <p><b>Category:</b>
+                <%= service.category %>
+            </p>
+
+            <p><b>Location:</b>
+                <%= service.location %>
+            </p>
+
+            <p><b>Price:</b> ₹<%= service.price %>
+            </p>
+
+        </div>
+
+        <% } %>
+
+</body>
+
+</html>

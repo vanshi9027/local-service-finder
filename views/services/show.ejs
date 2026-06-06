@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Details</title>
+</head>
+
+<body>
+    <h1>
+        <%= service.title %>
+    </h1>
+
+    <img src="<%= service.image %>" width="400">
+
+    <p><b>Category:</b>
+        <%= service.category %>
+    </p>
+
+    <p><b>Location:</b>
+        <%= service.location %>
+    </p>
+
+    <p><b>Price:</b> &#8377;<%= service.price.toLocaleString("en-IN") %>
+    </p>
+
+    <p><b>Rating:</b> ⭐ <%= service.rating %>
+    </p>
+
+    <p><b>Contact:</b>
+        <%= service.contact %>
+    </p>
+
+    <p><b>Description:</b></p>
+
+    <p>
+        <%= service.description %>
+    </p>
+
+    <a href=" #">
+        Back to Services
+    </a>
+
+</body>
